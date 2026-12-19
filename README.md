@@ -13,5 +13,14 @@
      javac Main.java
      java Main
      ```
-2. [Not started]
+2. **Completed:** Minimum transportation cost
+   - The program reads city names, direct connections, and route queries.
+   - City names are mapped to numeric indexes.
+   - Dijkstra's algorithm calculates minimum transportation costs.
+   - Distances are cached for repeated queries from the same source city.
+   - Run:
+     ```bash
+     javac Task2.java
+     java Task2
+     ```
 3. [Not started]
