@@ -23,4 +23,12 @@
      javac Task2.java
      java Task2
      ```
-3. [Not started]
+3. **Completed:** Sum of digits in 100!
+   - The program calculates `100!` with `BigInteger`.
+   - It converts the factorial to a string and sums all digits.
+   - The expected result is `648`.
+   - Run:
+     ```bash
+     javac Task3.java
+     java Task3
+     ```
